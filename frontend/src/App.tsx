@@ -18,7 +18,6 @@ import { PerfilPage } from "@/pages/estudiante/PerfilPage";
 import { CuentasPage } from "@/pages/cuentas/CuentasPage";
 import { GruposPage } from "@/pages/grupos/GruposPage";
 import { GrupoDetallePage } from "@/pages/grupos/GrupoDetallePage";
-import { AdministradorDashboardPage } from "@/pages/dashboards/AdministradorDashboardPage";
 import { DocenteComparativoPage } from "@/pages/docente/DocenteComparativoPage";
 import { IndicadoresPage } from "@/pages/indicadores/IndicadoresPage";
 import { IndicadorDocenteDetallePage } from "@/pages/indicadores/IndicadorDocenteDetallePage";
@@ -79,7 +78,7 @@ function App() {
             </Route>
 
             <Route element={<ProtectedRoute allowedRoles={["Administrador"]} />}>
-              <Route path="/administrador" element={<AdministradorDashboardPage />} />
+              <Route path="/administrador" element={<CoordinadorDashboardPage />} />
               <Route path="/administrador/usuarios" element={<CuentasPage />} />
             </Route>
           </Route>

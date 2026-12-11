@@ -1,7 +1,7 @@
 import * as React from "react";
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Bell, ChevronDown, CircleHelp, LogOut, Menu, Search } from "lucide-react";
+import { Bell, ChevronDown, LogOut, Menu, Search } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
 import { useNotificaciones } from "@/context/NotificacionesContext";
 import { ESTILO_SEVERIDAD } from "@/components/NotificacionesVentana";
@@ -103,9 +103,6 @@ export function Topbar({ onOpenMobileMenu }: TopbarProps) {
             </button>
           ))}
 
-        <button type="button" aria-label="Ayuda" title="Ayuda (próximamente)" className={`${ICON_BUTTON} hidden sm:flex`}>
-          <CircleHelp className="size-5" />
-        </button>
         <div ref={avisosRef} className="relative">
           <button
             type="button"

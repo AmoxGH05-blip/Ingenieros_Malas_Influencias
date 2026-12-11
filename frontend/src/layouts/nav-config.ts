@@ -1,11 +1,9 @@
-import { Award, BarChart3, FlaskConical, KeyRound, PieChart, ClipboardCheck, History, Layers, LayoutDashboard, TrendingUp, User, Users, type LucideIcon } from "lucide-react";
+import { Award, FlaskConical, KeyRound, PieChart, ClipboardCheck, History, Layers, LayoutDashboard, TrendingUp, User, Users, type LucideIcon } from "lucide-react";
 
 export interface NavItem {
   label: string;
   to: string;
   icon: LucideIcon;
-  /** Sin pantalla construida todavía: se muestra deshabilitado. */
-  soon?: boolean;
 }
 
 export interface NavGroup {
@@ -78,7 +76,6 @@ export const NAV_BY_ROLE: Record<string, NavGroup[]> = {
         { label: "Dashboard", to: "/administrador", icon: LayoutDashboard },
         { label: "Usuarios", to: "/administrador/usuarios", icon: Users },
         { label: "Grupos", to: "/coordinador/grupos", icon: Layers },
-        { label: "Avance de evaluaciones", to: "/coordinador", icon: BarChart3 },
         { label: "Estadísticas", to: "/coordinador/estadisticas", icon: PieChart },
         { label: "Talleres", to: "/coordinador/talleres", icon: FlaskConical },
         { label: "Indicadores docentes", to: "/coordinador/indicadores", icon: Award },

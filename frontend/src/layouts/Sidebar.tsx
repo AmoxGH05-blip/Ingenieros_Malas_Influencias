@@ -87,11 +87,6 @@ export function Sidebar({ groups, badges, collapsed, mobileOpen, onToggleCollaps
                   <>
                     <Icon className="size-5 shrink-0" aria-hidden />
                     <span className={cn("truncate", collapsed && "lg:hidden")}>{item.label}</span>
-                    {item.soon && (
-                      <span className={cn("ml-auto rounded bg-sidebar-accent px-1.5 py-0.5 text-[10px]", collapsed && "lg:hidden")}>
-                        Pronto
-                      </span>
-                    )}
                     {badge ? (
                       <span
                         className={cn(
@@ -106,18 +101,6 @@ export function Sidebar({ groups, badges, collapsed, mobileOpen, onToggleCollaps
                   </>
                 );
 
-                if (item.soon) {
-                  return (
-                    <span
-                      key={item.to}
-                      aria-disabled
-                      title={collapsed ? `${item.label} (próximamente)` : undefined}
-                      className={cn(ITEM_BASE, "cursor-not-allowed text-sidebar-muted/50", collapsed && "lg:justify-center")}
-                    >
-                      {content}
-                    </span>
-                  );
-                }
                 return (
                   <NavLink
                     key={item.to}
