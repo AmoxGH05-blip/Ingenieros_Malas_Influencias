@@ -149,13 +149,15 @@ Una persona maneja el teclado y la pantalla en cada bloque y los demás compleme
 6. **Un respaldo:** grabar antes un video corto de toda la demostración. Si falla el internet, se reproduce.
 7. **No intentar iniciar sesión mal.** Cinco intentos fallidos con una cuenta la bloquean 15 minutos (sale 429).
 
-### Estado de los datos de demostración (6 de noviembre, por la tarde)
+### Estado de los datos de demostración (11 de diciembre)
 
 - Ciclo activo: **Evaluacion Docente 2026-2027-1**.
-- `DEMO0005` tiene **0 de 5** evaluaciones de docentes hechas: es la cuenta ideal para evaluar en vivo. `DEMO0002` ya terminó las 5.
+- **Grupo de 30 alumnos demo** (`DEMO1001` a `DEMO1030`), inscritos en los tres grupos 3B, que **ya terminaron de evaluar a sus 3 docentes** (90 evaluaciones). Sus respuestas son de demostración, con promedios distintos por docente.
+- Por eso hoy las cifras son: **participación 97 % (34 de 35 alumnos)** y **evaluaciones enviadas 87 % (100 de 115)**; promedio institucional **7.77**; **8 docentes con promedio**.
+- **Ranking:** Patricia Salazar 9.19 (Excelente), Jorge Mendoza 8.48 (Bueno), Ana García 8.13 (Bueno), Luis Hernández, Carlos Martínez y Elena Torres 7.50 (Suficiente), Mariana Cortés 7.22 (Suficiente), Beatriz Ramírez 6.67 (No suficiente). La dona de categorías muestra las cuatro: 1 Excelente, 2 Bueno, 4 Suficiente y 1 No suficiente.
+- `DEMO0005` sigue con **0 de 5** evaluaciones hechas (ideal para evaluar en vivo). `DEMO0002` ya terminó las 5.
 - **Talleres ya activados** para Ingeniería en Sistemas Computacionales, con tres de demostración: *Laboratorio de redes*, *Laboratorio de bases de datos* y *Taller de programación*. Ningún alumno los ha evaluado todavía.
-- La participación hoy es **4 de 5 alumnos (80 %)** y 10 de 25 evaluaciones enviadas (40 %). **Al evaluar con `DEMO0005` esas cifras suben.** No es un error: es una buena forma de mostrar que el avance se actualiza solo.
-- Ranking actual: Ana García 8.13 (Bueno); Elena Torres, Carlos Martínez y Luis Hernández 7.50 (Suficiente); Beatriz Ramírez 6.67 (No suficiente). Las evaluaciones nuevas moverán estos números.
+- **Para quitar el grupo de 30 alumnos** y volver a las cifras anteriores: `database/cleanup_demo_cohorte.sql`. Para volver a sembrarlo: `backend/scripts/sembrar-demo-cohorte.js`.
 - **Aviso:** lo que hagan en la demostración **escribe en la base real**. Pídanme un script para dejar `DEMO0005` en 0 evaluaciones y los talleres sin evaluar cuando terminen.
 
 ### Bloque 1 — Pruebas en la terminal (Juan Antonio, 1 min)
