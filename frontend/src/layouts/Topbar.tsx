@@ -71,7 +71,7 @@ export function Topbar({ onOpenMobileMenu }: TopbarProps) {
   }
 
   return (
-    <header className="sticky top-0 z-20 flex h-[72px] items-center gap-3 border-b border-border bg-card px-4 sm:px-6">
+    <header className="print:hidden sticky top-0 z-20 flex h-[72px] items-center gap-3 border-b border-border bg-card px-4 sm:px-6">
       <button type="button" onClick={onOpenMobileMenu} aria-label="Abrir menú" className={`${ICON_BUTTON} lg:hidden`}>
         <Menu className="size-5" />
       </button>

@@ -1,3 +1,4 @@
+import { ReporteImprimible } from "@/components/ReporteImprimible";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { Cargando } from "@/components/indicadores/Cargando";
@@ -33,7 +34,8 @@ export function IndicadorDocenteDetallePage() {
 
       {historico && (
         <>
-          <div>
+          <ReporteImprimible titulo={`Indicadores de ${historico.docente.nombre}`} detalle={`Empleado ${historico.docente.numeroEmpleado}`} />
+          <div className="print:hidden">
             <h1 className="text-2xl font-semibold tracking-tight">{historico.docente.nombre}</h1>
             <p className="text-sm text-muted-foreground">Número de empleado {historico.docente.numeroEmpleado}</p>
           </div>

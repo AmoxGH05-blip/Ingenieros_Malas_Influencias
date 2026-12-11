@@ -78,3 +78,27 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+
+/* Impresion y "Guardar como PDF": hoja limpia, con los colores de las barras y las insignias, y sin cortar tarjetas a la mitad. */
+@page {
+  margin: 12mm;
+}
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+  [class*="overflow-x-auto"] {
+    overflow: visible !important;
+  }
+  [class*="rounded-xl"][class*="border"] {
+    break-inside: avoid;
+  }
+}

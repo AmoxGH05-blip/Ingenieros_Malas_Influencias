@@ -5,6 +5,7 @@ import { GraficaDistribucion } from "@/components/estadisticas/GraficaDistribuci
 import { GraficaTendencia } from "@/components/estadisticas/GraficaTendencia";
 import { MetricCard } from "@/components/dashboard/MetricCard";
 import { Button } from "@/components/ui/button";
+import { ReporteImprimible } from "@/components/ReporteImprimible";
 import { Card } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import { ApiError } from "@/lib/api";
@@ -65,12 +66,13 @@ export function EstadisticasPage() {  const [filtros, setFiltros] = useState<Fil
 
   return (
     <div className="mx-auto max-w-6xl space-y-6">
-      <div>
+      <ReporteImprimible titulo="Estadísticas institucionales" detalle={datos?.periodo?.nombre} />
+      <div className="print:hidden">
         <h1 className="text-2xl font-semibold tracking-tight">Estadísticas institucionales</h1>
         <p className="text-sm text-muted-foreground">{datos?.periodo ? datos.periodo.nombre : "Participación, promedios y tendencia por ciclo."}</p>
       </div>
 
-      <Card className="p-4">
+      <Card className="p-4 print:hidden">
         <div className="flex flex-col gap-2">
           <Label htmlFor="filtro-ciclo">Ciclo</Label>
           <select id="filtro-ciclo" className={SELECT_CLASS} value={periodoId} onChange={(e) => setPeriodoId(e.target.value)}>

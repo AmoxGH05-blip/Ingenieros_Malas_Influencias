@@ -1,3 +1,4 @@
+import { ReporteImprimible } from "@/components/ReporteImprimible";
 import { lazy, Suspense } from "react";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { HistoricoDocente } from "@/components/indicadores/HistoricoDocente";
@@ -14,7 +15,8 @@ export function DocenteDashboardPage() {
 
   return (
     <div className="mx-auto max-w-6xl space-y-6">
-      <div>
+      <ReporteImprimible titulo="Mi perfil docente" detalle={historico?.docente.nombre} />
+      <div className="print:hidden">
         <h1 className="text-2xl font-semibold tracking-tight">Mi perfil docente</h1>
         <p className="text-sm text-muted-foreground">
           {historico ? `${historico.docente.nombre} · ${historico.docente.numeroEmpleado}` : "Tus indicadores de evaluación por ciclo."}
