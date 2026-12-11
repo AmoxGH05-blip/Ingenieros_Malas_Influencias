@@ -32,7 +32,7 @@ function Actualizado({ desde }: { desde: number | null }) {
 }
 
 /** SCRUM-42: avance de las evaluaciones para Coordinación, con actualización automática cada 30 s. */
-export function CoordinadorDashboardPage() {
+export function CoordinadorDashboardPage({ incrustado = false }: { incrustado?: boolean }) {
   const [filtros, setFiltros] = useState<FiltrosCoordinacion | null>(null);
   const [seleccion, setSeleccion] = useState<Seleccion>({ periodoId: "", programaId: "", grupoId: "" });
   const [avance, setAvance] = useState<Avance | null>(null);
@@ -88,10 +88,14 @@ export function CoordinadorDashboardPage() {
   const resumen = avance?.resumen;
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6">
+    <div className={incrustado ? "space-y-6" : "mx-auto max-w-6xl space-y-6"}>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Avance de evaluaciones</h1>
+          {incrustado ? (
+            <h2 className="text-xl font-semibold tracking-tight">Avance de evaluaciones</h2>
+          ) : (
+            <h1 className="text-2xl font-semibold tracking-tight">Avance de evaluaciones</h1>
+          )}
           <p className="text-sm text-muted-foreground">
             {avance?.periodo ? avance.periodo.nombre : "Seguimiento de participación por carrera y grupo."}
           </p>
