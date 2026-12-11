@@ -58,7 +58,7 @@ export function DocentesTable({ asignaciones, limit, verTodasHref }: DocentesTab
   return (
     <section aria-label="Docentes por evaluar" className="space-y-4">
       <div className="flex flex-wrap items-center gap-3">
-        <div role="group" aria-label="Filtrar por estado" className="flex gap-1 rounded-xl bg-secondary p-1">
+        <div role="group" aria-label="Filtrar por estado" className="flex max-w-full gap-1 overflow-x-auto rounded-xl bg-secondary p-1">
           {tabs.map((tab) => (
             <button
               key={tab.id}
@@ -66,7 +66,7 @@ export function DocentesTable({ asignaciones, limit, verTodasHref }: DocentesTab
               aria-pressed={filtro === tab.id}
               onClick={() => setFiltro(tab.id)}
               className={cn(
-                "flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors",
+                "flex shrink-0 items-center gap-1.5 rounded-lg border px-2 py-1.5 text-xs font-medium transition-colors sm:gap-2 sm:px-3 sm:text-sm",
                 filtro === tab.id
                   ? "border-success/50 bg-card text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"

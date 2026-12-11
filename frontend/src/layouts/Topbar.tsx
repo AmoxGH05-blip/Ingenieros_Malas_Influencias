@@ -94,7 +94,7 @@ export function Topbar({ onOpenMobileMenu }: TopbarProps) {
                 onKeyDown={(event) => event.key === "Escape" && setSearchOpen(false)}
                 placeholder="Docente o materia…"
                 aria-label="Buscar docente o materia"
-                className="h-10 w-40 rounded-full border border-input bg-background pl-9 pr-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring sm:w-64"
+                className="h-10 w-40 rounded-full border border-input bg-background pl-9 pr-3 text-base outline-none sm:text-sm focus-visible:ring-2 focus-visible:ring-ring sm:w-64"
               />
             </form>
           ) : (
